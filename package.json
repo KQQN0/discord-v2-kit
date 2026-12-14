@@ -1,0 +1,28 @@
+{
+  "name": "discord-v2-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Discord Components V2 layout builder and legacy Embed-to-V2 migration toolkit for discord.js v14+.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "scripts": {
+    "test": "node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "components-v2",
+    "container-builder",
+    "embed-converter",
+    "discord-bot"
+  ],
+  "author": "Kaan Yılmaz <https://github.com/KQQN0>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KQQN0/discord-v2-kit.git"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
